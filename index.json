@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Composing blueprint checkpoints: pre-closing either side of a union changes nothing",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-300-7cdab95920f6-bbe260822865.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47916269840",
-      "updatedAt": "2026-12-07T21:36:44.378Z",
+      "updatedAt": "2026-12-07T21:36:48.246Z",
       "commentId": 7496618006,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-275-1f96aa8d768f-c7ee9bb21b78",
