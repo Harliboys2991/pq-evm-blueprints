@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact dependency reuse: a bundle's declared dependencies determine its checkpoint",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-275-314eb37c6e30-9d6a573e928b.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47920523666",
-      "updatedAt": "2026-12-07T21:55:36.034Z",
+      "updatedAt": "2026-12-07T21:55:40.822Z",
       "commentId": 7497122706,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-269-5a4e0f519be6-e54eae7ea7a8",
