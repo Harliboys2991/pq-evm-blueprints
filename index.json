@@ -15,6 +15,23 @@
       "title": "CL-A3 (EthLib#5566): Cross-duty and cross-fork leanXMSS SigningData domain separation over EthLib XmssDuty.SignedAt",
       "status": "credited",
       "points": "900",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2900",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "520",
+        "total_award_budgets": "60400",
+        "total_awarded": "60220",
+        "total_impact_points": "863",
+        "total_initial_points": "59357",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "8637",
+        "transferable": false
+      },
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-325-4cfe03d4a517-2418ec0b694a.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47915354622",
-      "updatedAt": "2026-12-07T21:20:53.428Z",
+      "updatedAt": "2026-12-07T21:20:58.662Z",
       "commentId": 7495792586,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-275-d3efbe884b54-6cacdb43d68e",
