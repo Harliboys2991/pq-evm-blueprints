@@ -15,6 +15,23 @@
       "title": "WHIR sampler reuses dirty bitmap memory without clearing it between invocations",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5100",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "960",
+        "total_award_budgets": "61000",
+        "total_awarded": "60820",
+        "total_impact_points": "863",
+        "total_initial_points": "59957",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "8757",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-319-e21cdecac247-974bb4225ae2.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47916398318",
-      "updatedAt": "2026-12-07T21:46:40.519Z",
+      "updatedAt": "2026-12-07T21:46:46.846Z",
       "commentId": 7496740148,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-300-7cdab95920f6-bbe260822865",
