@@ -15,6 +15,23 @@
       "title": "Expanding a blueprint checkpoint: seeds plus the closures of their direct dependencies",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2900",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "520",
+        "total_award_budgets": "61600",
+        "total_awarded": "61420",
+        "total_impact_points": "863",
+        "total_initial_points": "60557",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "8877",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-326-581de43b2e45-1cdd7da396db.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47923585886",
-      "updatedAt": "2026-12-07T22:26:18.288Z",
+      "updatedAt": "2026-12-07T22:26:23.718Z",
       "commentId": 7497190917,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-300-544f13d88894-04cb7243cf36",
