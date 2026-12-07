@@ -15,13 +15,30 @@
       "title": "Dependency cost: budgeted checkpoints and optimal substructure of checking paths",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2900",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "520",
+        "total_award_budgets": "62200",
+        "total_awarded": "62020",
+        "total_impact_points": "863",
+        "total_initial_points": "61157",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "8997",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-330-bc46472cfefc-af4c8e4369d4.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47926662599",
-      "updatedAt": "2026-12-07T22:55:48.977Z",
+      "updatedAt": "2026-12-07T22:55:55.133Z",
       "commentId": 7498385204,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-300-da123250ffb1-72b130789c1a",
