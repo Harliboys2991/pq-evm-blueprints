@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Blueprint dependency DAGs: checkpoints are exactly the dependency-closed sets",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-269-19f078c71a0b-9abea726e53f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47926599473",
-      "updatedAt": "2026-12-07T22:43:30.159Z",
+      "updatedAt": "2026-12-07T22:43:34.084Z",
       "commentId": 7498316864,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-327-79757ffce9f6-e85e00cb7119",
