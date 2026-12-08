@@ -15,6 +15,23 @@
       "title": "EIP-8141 frameTransactionHash binds the whole frame transaction, up to a Keccak-256 collision at one of its four named hash calls",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2200",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "665",
+        "total_award_budgets": "86000",
+        "total_awarded": "85820",
+        "total_impact_points": "1995",
+        "total_initial_points": "83825",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "15240",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-360-5d1887e2d366-5a8cf8241bf6.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48015171796",
-      "updatedAt": "2026-12-08T08:03:27.527Z",
+      "updatedAt": "2026-12-08T08:03:35.125Z",
       "commentId": 7507904817,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-363-04787dc7ba3a-31cdce36df11",
