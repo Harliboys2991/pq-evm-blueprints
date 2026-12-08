@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Symbolic EVM execution for leanSPHINCS hash steps: any-length KECCAK256 and REVERT added to the credited executor (PRs 198/214), shown on a tree-climb level",
       "status": "credited",
-      "points": "180",
+      "points": "195",
       "walletTotalPoints": {
         "impact_points": "1231",
         "initial_points": "13449",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "15",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-381-4ce1e3a93b76-10776e5d029d",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "30",
+        "returned_points": "15",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-381-4ce1e3a93b76-10776e5d029d.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48054503614",
-      "updatedAt": "2026-12-08T12:13:02.180Z",
+      "updatedAt": "2026-12-08T12:13:10.125Z",
       "commentId": 7514532914,
       "needsResume": true
     },
