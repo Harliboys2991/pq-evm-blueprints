@@ -15,6 +15,23 @@
       "title": "EthLib#2060: Post-PQ pending consolidation invariant and same-epoch QueueFrom preservation without the unregistered withdrawability delay assumption",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "65",
+        "total_award_budgets": "86650",
+        "total_awarded": "86470",
+        "total_impact_points": "1995",
+        "total_initial_points": "84475",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "15370",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-369-4a819e171d40-44d5cd1ab033.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48015177315",
-      "updatedAt": "2026-12-08T08:20:08.514Z",
+      "updatedAt": "2026-12-08T08:20:14.835Z",
       "commentId": 7510176438,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-365-5e6689fc5ca4-232292bbad3d",
