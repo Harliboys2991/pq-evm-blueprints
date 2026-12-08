@@ -15,6 +15,23 @@
       "title": "CL-A1 (EthLib#5566): from PQ a processed block is applied with its proposer's leanXMSS signature",
       "status": "credited",
       "points": "3000",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "5900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5900",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "1620",
+        "total_award_budgets": "65500",
+        "total_awarded": "65320",
+        "total_impact_points": "863",
+        "total_initial_points": "64457",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "10157",
+        "transferable": false
+      },
       "awardBudget": "3000",
       "initialPaid": "1900",
       "impactReserve": "1100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-335-91d3ef8d9f46-dd6885582433.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47950234950",
-      "updatedAt": "2026-12-08T00:17:52.697Z",
+      "updatedAt": "2026-12-08T00:17:58.002Z",
       "commentId": 7500002438,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-269-8d88f7052035-551c6900664b",
