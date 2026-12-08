@@ -20,14 +20,38 @@
       "impactReserve": "895",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-361-2d9bc13157d5-f67fa0a6bb70",
+        "status": "provisional",
+        "budget": 895,
+        "band_points": 298,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-344-28455192cd7d-2fabdae93795",
+            "points": "298",
+            "reason_excerpt": "M4 extracts M1's packed-address byte equality into AdrsBytes and applies it through wb_type, wb_chain and wb_tnode. These equalities identify EVM address words with scheme addresses for encoding, chain, leaf and Merkle-node hashes. This is substantive, useful reuse, not an import alone. The demonstrated contribution is replaceable bit-packing infrastructure; neither unused mutation results nor the claimed source-size constraint warrants additional credit.",
+            "reason_hash": "544eca6938d98fa68d7c9c04c777f61e088bccb2b8f31ac03252d62c7a02d2a1"
+          },
+          {
+            "band": 1,
+            "id": "pr-350-33ebb243f7e1-ecc43d5010fc",
+            "points": "298",
+            "reason_excerpt": "M4 extracts M2's truncated-hash byte equality into Bridge. Its hb lemma then converts EVM hashes into scheme addressed hashes in the encoding comparison, chain induction, leaf equality and Merkle-fold induction. This supplies a genuine semantic interface used throughout the proof. However, the bounded evidence supports infrastructure impact for connecting existing Keccak representations, not discovery credit or a sufficiently demonstrated basis for a higher band. M2's separate message-digest extraction results receive no credit here.",
+            "reason_hash": "89697689594d0d9d22fb9206a74187bcacf4424f58c3defa9d10ce5b1bd10ec7"
+          }
+        ],
+        "reason": "Award two bands total, paying 596 points from the existing 895-point attribution reserve. The remaining 299 points return to the downstream contributor; the upfront payout remains unchanged. The two reused interfaces have distinct roles—address serialization and hash-output correspondence—with no demonstrated circular attribution or duplicate payment for the same mathematical fact. Only the conjuncts actually used are credited, rather than treating milestone separation as evidence of impact. Their repeated application supports useful infrastructure awards but does not by itself establish highe"
+      },
       "dependencies": [
         "pr-344-28455192cd7d-2fabdae93795",
         "pr-350-33ebb243f7e1-ecc43d5010fc"
       ],
       "report": "reports/pr-361-2d9bc13157d5-f67fa0a6bb70.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975912673",
-      "updatedAt": "2026-12-08T06:00:25.568Z",
+      "updatedAt": "2026-12-08T06:00:32.059Z",
       "commentId": 7507293668,
       "needsResume": true
     },
