@@ -20,7 +20,38 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-367-cf09ebd86f06-e4fea6142a63",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-350-33ebb243f7e1-ecc43d5010fc",
+            "points": "43",
+            "reason_excerpt": "The proof of verify_eq_evmAccepts destructures the M2 theorem and uses its index and FORS-leaf conjuncts (hI, hL) to prove hidx and hlv. These fix the index and the 24 leaves at which the FORS and hypertree parts are evaluated, so the use is real and necessary. It is a bounded piece of the composition and a narrow slice of M2, so it is useful but replaceable infrastructure, not discovery-level reuse.",
+            "reason_hash": "80c5891150ea9aae08fb2ac28b19218fc907a7ae90ff8d5c9f204ae7563dff71"
+          },
+          {
+            "band": 1,
+            "id": "pr-355-62f5da5893f7-921bd9938278",
+            "points": "43",
+            "reason_excerpt": "The M3 theorem's fourth conjunct is applied directly (hK) and, after unfolding forsKey, treeRootF and the shared helpers, becomes hF. hF states that the FORS key bytes equal the little-endian bytes of forsRecover, which is the message signed by layer 0. It supplies the whole FORS part of the composition. The downstream step is a single application of it, so this earns modest, replaceable credit.",
+            "reason_hash": "76a27187976c0c461874e0778659d49bbe73ff3c0ec5dbee9a8703ba446bd3b2"
+          },
+          {
+            "band": 1,
+            "id": "pr-361-2d9bc13157d5-f67fa0a6bb70",
+            "points": "43",
+            "reason_excerpt": "The M4 theorem is the core of layer_step, which is instantiated at L0, L1 and L2. The digit-sum-not-128 case gives none and the digit-sum-128 case gives a root equal to the treeFold bytes. This is the heaviest reuse of the three and it is substantive. However, the downstream proof only chains three instances of M4 with the verifyLayers equation lemmas, and the downstream result itself is rated incremental. Band 1 is therefore appropriate, not band 2 or higher.",
+            "reason_hash": "c76a1fc4ca242806a30fc72d14bb0b03d2999dd64068da214f5ef4336bb09c36"
+          }
+        ],
+        "reason": "All three dependencies are used in the proof body and the use is necessary. The downstream result is a composition of M2, M3 and M4 into a pure EVM-word model, with limited added mathematical novelty. Each dependency earns modest credit (band 1) for substantive but replaceable infrastructure, for 3 bands in total. No band 2 or higher is justified, and nothing further is allocated."
+      },
       "dependencies": [
         "pr-350-33ebb243f7e1-ecc43d5010fc",
         "pr-355-62f5da5893f7-921bd9938278",
@@ -28,7 +59,7 @@
       ],
       "report": "reports/pr-367-cf09ebd86f06-e4fea6142a63.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48018143897",
-      "updatedAt": "2026-12-08T08:36:18.039Z",
+      "updatedAt": "2026-12-08T08:36:25.678Z",
       "commentId": 7510679996,
       "needsResume": true
     },
