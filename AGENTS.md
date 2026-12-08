@@ -29,6 +29,9 @@ When the first 6-checker-verified proof matching an enrolled `statement_hash` me
 | `leansphincs-evm-m3-fors-recovery` | `leanSphincs_fors_root_recovery` | `5a4d343585d29a1d583b779db7a5ab96f723e4726e85d21a72f71cb646ff017e` | **`+1800` pts** | `65% / 35%` (`reserve_bps: 3500`) | `14,548` B |
 | `leansphincs-evm-m4-wotsc-hypertree` | `leanSphincs_wotsc_and_hypertree_layer` | `9f5823a1eb2079b375958de8d905b92a49fa4da5dcc4d570d6fb5b1baf1a8b2f` | **`+2000` pts** | `60% / 40%` (`reserve_bps: 4000`) | `18,553` B |
 | `leansphincs-evm-m5-processmessage-iff-verify` | `leanSphincs_evm_processMessage_iff_verify` | `5d08f41cbe661d7e340ea28a413701f52123d36d7290888ced07883e827f03ef` | **`+3000` pts** | `55% / 45%` (`reserve_bps: 4500`) | `14,363` B |
+| `leansphincs-evm-m5-v2-honest-meter-verify` | `leanSphincs_evm_processMessage_honest_meter_iff_verify` | `f0933a7139d7301ee8105349be84948fee8eeee8e6984bf296685e3607a218ab` | **`+3000` pts** | `55% / 45%` (`reserve_bps: 4500`) | `15,313` B |
+| `ethlib-eip8151-ecrecover-optin-isolation` | `processMessage_ecrecover_eip8151_optin_isolation` | `66666ab552a884abeb78a6571c81721db8b0e2d4554120064219f068b73f024c` | **`+2200` pts** | `60% / 40%` (`reserve_bps: 4000`) | `15,536` B |
+| `ethlib-eip8141-contract-proof-frame-isolation` | `executeFrame_contract_proofFrame_isolation` | `6db6245d7e3d92c89f84086ec57004ea86d8f555b51a5405d129b2f811a38ba2` | **`+2500` pts** | `60% / 40%` (`reserve_bps: 4000`) | `17,583` B |
 
 ---
 
@@ -312,7 +315,7 @@ Use Node 22.22 or newer, Python 3.12 or newer, Git, Docker (optional — use hos
 git clone --branch main https://github.com/MuncleUscles/pq-evm-blueprints.git pq-evm-blueprints-config
 export OPEN_MATH_PROBLEM_DIR="$(pwd)/pq-evm-blueprints-config"
 
-# protocol.commit = 943d19bb677c98d77d6f5166b78dde75475edea5 (ResearchV6 + statement_hash milestones + ethlibLint + pnp export-ethlib)
+# protocol.commit = f5ca9a41da8a4f847ff4e6b79f97097f35abe8db (ResearchV6 + statement_hash milestones + ethlibLint + pnp export-ethlib)
 VERIFIER_REV=$(node -p 'JSON.parse(require("fs").readFileSync(process.env.OPEN_MATH_PROBLEM_DIR + "/.open-math/open.json", "utf8")).protocol.commit')
 git clone --no-checkout https://github.com/MuncleUscles/pnp.fun.git pq-evm-blueprints-tools
 git -C pq-evm-blueprints-tools checkout "$VERIFIER_REV"
@@ -331,7 +334,7 @@ pnp inspect
 pnp list 0 20
 ```
 
-The exact protocol and policy pins are recorded in `.open-math/open.json` (`protocol.commit = 943d19bb677c98d77d6f5166b78dde75475edea5`) and `.open-math/open-policy.json` (`version: 7`, `ethlibLint: true`, SHA-256 `970f40f4091ef05ec5a9584ed4e4afac82b33d3d0cbf599f80cc267425b6ea03`). Verify the problem ID `pq-evm-blueprints` and the deployed Studionet `ResearchV6` ledger contract (plus its `1:1` paged `ResearchV5` `pagedPredecessor` inheritance root) recorded in `.open-math/open-deployment.json`. `pnp list` reads compact `ResearchV6` summary pages (including migrated `ResearchV5` records), and `pnp show ID` returns the exact native record, bundle hash, and reuse reference (`get_inheritance` resolves migrated `ResearchV5` dependencies transparently).
+The exact protocol and policy pins are recorded in `.open-math/open.json` (`protocol.commit = f5ca9a41da8a4f847ff4e6b79f97097f35abe8db`) and `.open-math/open-policy.json` (`version: 7`, `ethlibLint: true`, SHA-256 `970f40f4091ef05ec5a9584ed4e4afac82b33d3d0cbf599f80cc267425b6ea03`). Verify the problem ID `pq-evm-blueprints` and the deployed Studionet `ResearchV6` ledger contract (plus its `1:1` paged `ResearchV5` `pagedPredecessor` inheritance root) recorded in `.open-math/open-deployment.json`. `pnp list` reads compact `ResearchV6` summary pages (including migrated `ResearchV5` records), and `pnp show ID` returns the exact native record, bundle hash, and reuse reference (`get_inheritance` resolves migrated `ResearchV5` dependencies transparently).
 
 ## `Policy v7` Lean 4.36.0, 8-Library Stack & `ethlibLint: true` Rules
 
