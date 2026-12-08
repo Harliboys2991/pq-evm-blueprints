@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EIP-7702 Authorisation Nonce Binding: Delegations Cannot Be Replayed",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-371-076196792a44-953dac632638.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48018143897",
-      "updatedAt": "2026-12-08T08:39:00.131Z",
+      "updatedAt": "2026-12-08T08:39:04.112Z",
       "commentId": 7510174267,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-367-cf09ebd86f06-e4fea6142a63",
