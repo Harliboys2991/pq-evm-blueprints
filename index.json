@@ -15,6 +15,23 @@
       "title": "leanSPHINCS verifier runtime in EVM bytecode: entry prologue, wrong-length revert and both return phases on the credited executor (PRs 198/214)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "1231",
+        "initial_points": "13614",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14845",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "3104",
+        "total_award_budgets": "90325",
+        "total_awarded": "90145",
+        "total_impact_points": "2154",
+        "total_initial_points": "87991",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "15946",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-381-4ce1e3a93b76-10776e5d029d",
@@ -22,9 +39,9 @@
       ],
       "report": "reports/pr-388-c839b13a4f55-ddc9b274ff96.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48073270176",
-      "updatedAt": "2026-12-08T14:05:08.581Z",
+      "updatedAt": "2026-12-08T14:05:16.874Z",
       "commentId": 7518862455,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-353-084c08dc5a54-a9013f27e47f",
