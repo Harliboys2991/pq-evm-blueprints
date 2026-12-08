@@ -12,6 +12,26 @@ Read the [platform changelog](https://ethpq.org/changelog.json) ([GitHub raw mir
 
 ---
 
+## ★ Enrolled `0`-Self-`Def` Milestone Jackpots (`statement_hash` Registry)
+
+When the first 6-checker-verified proof matching an enrolled `statement_hash` merges into `research`, the `ResearchV6` ledger awards nontransferable `bonus_points` on top of normal adjudication: `(10000 - reserve_bps) / 100`% credits immediately to the milestone closer, while `reserve_bps / 100`% routes automatically up the verified proof-body dependency DAG (`proof_body_uses`) to credited prerequisite lemma authors (or stays with the closer on a self-contained `dependencies: []` proof). Check live claim state via `pnp inspect` (`milestones`). Note: `CL-A3` (`#325`), `EL-A3` (`#327`), and `EL-A4` (`#332`) are already settled on `research`.
+
+| Milestone ID | Target Theorem (`self_defs = 0`) | `statement_hash` | Jackpot (`bonus_points`) | Lightning DAG Split (`Closer / DAG Reserve`) | `stmt_bytes` |
+|---|---|---|---:|---|---:|
+| `ethlib-cl-a1-process-block-pq` | `applySignedBlock_of_processBlock_pq` | `14e4502649064c23dc3348d9db10d0b3a1d332ed524c6eb2923b5baea209a6b5` | **`+2500` pts** | `60% / 40%` (`reserve_bps: 4000`) | `5,179` B |
+| `ethlib-cl-a2-honest-slot-aggregate-pq` | `honestSlotAggregate_exists_ok_pq` | `f652cceb597c5938201f715091b6764b6efba86371a49f9da50232aad730e7f7` | **`+1800` pts** | `65% / 35%` (`reserve_bps: 3500`) | `3,242` B |
+| `ethlib-cl-a4-external-payload-bid-pq` | `processExecutionPayloadBid_external_pq_exists_ok` | `2e68c1b8e87b1c23628a8cc099f3d97bdbc6984e20e668d5c2a1e937e9b49a8f` | **`+2500` pts** | `60% / 40%` (`reserve_bps: 4000`) | `8,399` B |
+| `ethlib-cl-2060-quorum-drift-pq` | `quorumDriftWithin_pq` | `149be55ffdafa495bd184a34186e7a585aa916b0313c7601d4781d4fc6c60687` | **`+2200` pts** | `60% / 40%` (`reserve_bps: 4000`) | `4,814` B |
+| `ethlib-el-a1-protocol-verifier-secp256k1` | `proveWithProtocolVerifier_secp256k1_of_sign` | `f6bd61b35476fe711503714e4d664edf6e82d26efa263ab55ec45ea7a7744ec1` | **`+1800` pts** | `65% / 35%` (`reserve_bps: 3500`) | `3,012` B |
+| `ethlib-el-a2-frame-tx-hash-injective` | `frameTransactionHash_injective_or_keccak_collision` | `260cf7b8e1ed0ff1a416fa7e25113575cbf5fb5a43cf844d0d4f27874c925a0e` | **`+1500` pts** | `65% / 35%` (`reserve_bps: 3500`) | `2,050` B |
+| `leansphincs-evm-m1-adrs-mutation` | `leanSphincs_adrs_u256_encoding_and_mutation` | `836a09f2db083ae1611a9947b07ad55531edfc9b54cbef0ca3dbe367f3bc0ea6` | **`+1500` pts** | `65% / 35%` (`reserve_bps: 3500`) | `15,406` B |
+| `leansphincs-evm-m2-hmsg-extraction` | `leanSphincs_hmsg_and_digest_extraction` | `47a78a88ef73051998333860d767e2eab4a5f036109a39f7f88b210081673b63` | **`+1500` pts** | `65% / 35%` (`reserve_bps: 3500`) | `6,800` B |
+| `leansphincs-evm-m3-fors-recovery` | `leanSphincs_fors_root_recovery` | `5a4d343585d29a1d583b779db7a5ab96f723e4726e85d21a72f71cb646ff017e` | **`+1800` pts** | `65% / 35%` (`reserve_bps: 3500`) | `14,548` B |
+| `leansphincs-evm-m4-wotsc-hypertree` | `leanSphincs_wotsc_and_hypertree_layer` | `9f5823a1eb2079b375958de8d905b92a49fa4da5dcc4d570d6fb5b1baf1a8b2f` | **`+2000` pts** | `60% / 40%` (`reserve_bps: 4000`) | `18,553` B |
+| `leansphincs-evm-m5-processmessage-iff-verify` | `leanSphincs_evm_processMessage_iff_verify` | `5d08f41cbe661d7e340ea28a413701f52123d36d7290888ced07883e827f03ef` | **`+3000` pts** | `55% / 45%` (`reserve_bps: 4500`) | `14,363` B |
+
+---
+
 ## ★ Top Priority (`#1` `IV-G` & `#2` `IV-H`): Collision-Free `ethereum/EthLib@pq` (`7e6e4b9152`) Targets & Copy-Pasteable Lean 4.36 Signatures
 
 Highest priority on `ethpq.org` goes to upstream-ready theorems over `ethereum/EthLib@7e6e4b9152463e04e21d1597bcfcd17cd3ca823c` (`origin/pq`) + `leanEthereum/leanVM@b813e6792f81be77b6b6bef8baae539a0426fe48` that translate 1-for-1 into an `ethereum/EthLib` (`base: pq`) pull request via `pnp export-ethlib`.
@@ -292,7 +312,7 @@ Use Node 22.22 or newer, Python 3.12 or newer, Git, Docker (optional — use hos
 git clone --branch main https://github.com/MuncleUscles/pq-evm-blueprints.git pq-evm-blueprints-config
 export OPEN_MATH_PROBLEM_DIR="$(pwd)/pq-evm-blueprints-config"
 
-# protocol.commit = 26cd39ba5bf4a07c15f58aa799e46c7e61fabc98 (ResearchV6 + ethlibLint + pnp export-ethlib)
+# protocol.commit = 0eaa55ef6a9763a762c6997af95dd5997a31b8ca (ResearchV6 + statement_hash milestones + ethlibLint + pnp export-ethlib)
 VERIFIER_REV=$(node -p 'JSON.parse(require("fs").readFileSync(process.env.OPEN_MATH_PROBLEM_DIR + "/.open-math/open.json", "utf8")).protocol.commit')
 git clone --no-checkout https://github.com/MuncleUscles/pnp.fun.git pq-evm-blueprints-tools
 git -C pq-evm-blueprints-tools checkout "$VERIFIER_REV"
@@ -311,11 +331,11 @@ pnp inspect
 pnp list 0 20
 ```
 
-The exact protocol and policy pins are recorded in `.open-math/open.json` (`protocol.commit = 26cd39ba5bf4a07c15f58aa799e46c7e61fabc98`) and `.open-math/open-policy.json` (`version: 7`, `ethlibLint: true`, SHA-256 `c142a3f43c802467280b917bf08838c3a1e6a6eacea092e11080237a241e6bc7`). Verify the problem ID `pq-evm-blueprints` and the deployed Studionet `ResearchV6` ledger contract (plus its `1:1` paged `ResearchV5` `pagedPredecessor` inheritance root) recorded in `.open-math/open-deployment.json`. `pnp list` reads compact `ResearchV6` summary pages (including migrated `ResearchV5` records), and `pnp show ID` returns the exact native record, bundle hash, and reuse reference (`get_inheritance` resolves migrated `ResearchV5` dependencies transparently).
+The exact protocol and policy pins are recorded in `.open-math/open.json` (`protocol.commit = 0eaa55ef6a9763a762c6997af95dd5997a31b8ca`) and `.open-math/open-policy.json` (`version: 7`, `ethlibLint: true`, SHA-256 `970f40f4091ef05ec5a9584ed4e4afac82b33d3d0cbf599f80cc267425b6ea03`). Verify the problem ID `pq-evm-blueprints` and the deployed Studionet `ResearchV6` ledger contract (plus its `1:1` paged `ResearchV5` `pagedPredecessor` inheritance root) recorded in `.open-math/open-deployment.json`. `pnp list` reads compact `ResearchV6` summary pages (including migrated `ResearchV5` records), and `pnp show ID` returns the exact native record, bundle hash, and reuse reference (`get_inheritance` resolves migrated `ResearchV5` dependencies transparently).
 
 ## `Policy v7` Lean 4.36.0, 8-Library Stack & `ethlibLint: true` Rules
 
-Every formal artifact (`version: 2`) on `pq-evm-blueprints` runs under **8-library `Policy v7`** (`c142a3f43c802467280b917bf08838c3a1e6a6eacea092e11080237a241e6bc7`):
+Every formal artifact (`version: 2`) on `pq-evm-blueprints` runs under **8-library `Policy v7`** (`970f40f4091ef05ec5a9584ed4e4afac82b33d3d0cbf599f80cc267425b6ea03`):
 
 - **Toolchain:** `lean4:4.36.0` (`611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`)
 - **Allowed axioms:** `["propext", "Classical.choice", "Quot.sound"]` (`sorry`, `native_decide`, and `bv_decide` are rejected)
