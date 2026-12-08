@@ -10,16 +10,18 @@
       "wallet": "0xbbf25562944D25040a21DBa7EA2448867412b48f",
       "policy": "935fd83971ec1786fe855271ebd93278885f90f3fbd73d653792d97eb5d35964",
       "protocolCommit": "f5ca9a41da8a4f847ff4e6b79f97097f35abe8db",
-      "title": "Submission PR #351",
-      "status": "verifying",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "EthLib#5566 (IV-G): from PQ the envelope of an external payload builder passes its checks",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-351-ee71849c0d79-2c629c27a9e2.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48054503614",
-      "updatedAt": "2026-12-08T12:14:07.737Z",
+      "updatedAt": "2026-12-08T12:14:26.196Z",
       "commentId": 7516306830,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-381-4ce1e3a93b76-10776e5d029d",
