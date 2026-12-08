@@ -15,6 +15,23 @@
       "title": "IV-G: two ways a legacy deposit is voided from PQ in EthLib: unsigned preregistration (EIP-8205/8530 signature omitted), prior derived-key deposit",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "1231",
+        "initial_points": "12069",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13300",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "2819",
+        "total_award_budgets": "88375",
+        "total_awarded": "88195",
+        "total_impact_points": "2124",
+        "total_initial_points": "86071",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "15586",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-379-9cc15c6edaca-26fdb87e11ea.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48031952297",
-      "updatedAt": "2026-12-08T10:16:12.856Z",
+      "updatedAt": "2026-12-08T10:16:19.598Z",
       "commentId": 7512834183,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-371-076196792a44-1990418b3a64",
