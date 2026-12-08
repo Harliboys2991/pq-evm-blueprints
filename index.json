@@ -15,13 +15,30 @@
       "title": "EthLib#5566 (IV-G): from PQ the envelope of an external payload builder passes its checks",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "9600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "9600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "2860",
+        "total_award_budgets": "75675",
+        "total_awarded": "75495",
+        "total_impact_points": "863",
+        "total_initial_points": "74632",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "13142",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-351-bd7ec3e2d2ea-0a4ee498336a.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47971961590",
-      "updatedAt": "2026-12-08T04:35:49.329Z",
+      "updatedAt": "2026-12-08T04:35:56.187Z",
       "commentId": 7505245253,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-350-33ebb243f7e1-ecc43d5010fc",
