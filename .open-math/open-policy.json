@@ -137,6 +137,27 @@
       "statement_hash": "5d08f41cbe661d7e340ea28a413701f52123d36d7290888ced07883e827f03ef",
       "bonus_points": 3000,
       "reserve_bps": 4500
+    },
+    {
+      "id": "leansphincs-evm-m5-v2-honest-meter-verify",
+      "title": "leanSPHINCS M5-v2: Top-Level EVM Bytecode Execution Equivalence to Sphincs.verify Under Honest Charge Meters",
+      "statement_hash": "f0933a7139d7301ee8105349be84948fee8eeee8e6984bf296685e3607a218ab",
+      "bonus_points": 3000,
+      "reserve_bps": 4500
+    },
+    {
+      "id": "ethlib-eip8151-ecrecover-optin-isolation",
+      "title": "Hegota EIP-8151 ECRECOVER Opt-In Isolation: Unmigrated EOA / EIP-7702 Continuity & PQ Account ECDSA Silencing",
+      "statement_hash": "66666ab552a884abeb78a6571c81721db8b0e2d4554120064219f068b73f024c",
+      "bonus_points": 2200,
+      "reserve_bps": 4000
+    },
+    {
+      "id": "ethlib-eip8141-contract-proof-frame-isolation",
+      "title": "Hegota EIP-8141 Contract Proof-Frame Pure Execution, Claim Resolution & State/Warm-Set Isolation",
+      "statement_hash": "6db6245d7e3d92c89f84086ec57004ea86d8f555b51a5405d129b2f811a38ba2",
+      "bonus_points": 2500,
+      "reserve_bps": 4000
     }
   ]
 }
