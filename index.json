@@ -15,6 +15,23 @@
       "title": "EL-A2 milestone is vacuous: its Keccak-collision disjunct is true by pigeonhole, so this proof of it says nothing about frameTransactionHash binding",
       "status": "credited",
       "points": "1725",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1725",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1725",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "570",
+        "total_award_budgets": "85300",
+        "total_awarded": "84225",
+        "total_impact_points": "1399",
+        "total_initial_points": "82826",
+        "total_note_points": "12000",
+        "total_reserved_points": "1075",
+        "total_returned_points": "14801",
+        "transferable": false
+      },
       "awardBudget": "1725",
       "initialPaid": "1155",
       "impactReserve": "570",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-358-439405e57ddf-106addea863c.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975912673",
-      "updatedAt": "2026-12-08T06:08:18.056Z",
+      "updatedAt": "2026-12-08T06:08:23.211Z",
       "commentId": 7506741865,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-361-2d9bc13157d5-f67fa0a6bb70",
