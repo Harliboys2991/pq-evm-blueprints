@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "M3 (IV-I): slicing the 4,224-byte FORS opening and hashing 24 leaves, 240 nodes and the 432-byte T_k buffer recovers forsTreeRecover and forsRecover",
       "status": "credited",
-      "points": "1690",
+      "points": "1944",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "6365",
@@ -35,15 +35,15 @@
       "awardBudget": "2450",
       "initialPaid": "1690",
       "impactReserve": "760",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "254",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-355-62f5da5893f7-921bd9938278",
-        "status": "provisional",
+        "status": "settled",
         "budget": 760,
         "band_points": 253,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "506",
+        "returned_points": "254",
         "allocations": [
           {
             "band": 1,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-355-62f5da5893f7-921bd9938278.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975678450",
-      "updatedAt": "2026-12-08T05:21:33.289Z",
+      "updatedAt": "2026-12-08T05:21:40.634Z",
       "commentId": 7506082868,
       "needsResume": true
     },
