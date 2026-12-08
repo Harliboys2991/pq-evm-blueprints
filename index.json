@@ -15,6 +15,23 @@
       "title": "Formal: EIP-8141 + EIP-8504 Mode-4 proof frame execution, approval monotonicity, and gas-cap invariants (EIPAA.FrameIntrospectionSpec)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "20",
+        "initial_points": "1875",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1895",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "235",
+        "total_award_budgets": "69125",
+        "total_awarded": "68945",
+        "total_impact_points": "863",
+        "total_initial_points": "68082",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "11107",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-309-e91fd7c1a784-684b5ee9f07e.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47970486656",
-      "updatedAt": "2026-12-08T03:10:53.459Z",
+      "updatedAt": "2026-12-08T03:10:59.010Z",
       "commentId": 7503667818,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-308-179a976ec850-c7e5b5468542",
