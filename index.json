@@ -15,15 +15,32 @@
       "title": "W3C.LeanSphincs464128QromSufCma: the quantum hidden-value and composed bounds for leanSPHINCS",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1440",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1440",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "240",
+        "total_award_budgets": "89575",
+        "total_awarded": "89395",
+        "total_impact_points": "2124",
+        "total_initial_points": "87271",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "15826",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-112-f831e19b36f7-7a20668f56c1"
       ],
       "report": "reports/pr-242-a067a6996b5d-547a7c69fa6b.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48042585121",
-      "updatedAt": "2026-12-08T11:05:24.938Z",
+      "updatedAt": "2026-12-08T11:05:32.905Z",
       "commentId": 7514385437,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-351-912b5048ea1c-8f6279e2b357",
