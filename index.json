@@ -15,6 +15,23 @@
       "title": "CL-A2 (IV-G, EthLib#5566): from PQ the honest aggregate of a slot is built whenever its committees have values and one has an honest member",
       "status": "credited",
       "points": "2275",
+      "walletTotalPoints": {
+        "impact_points": "506",
+        "initial_points": "8894",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9400",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "2364",
+        "total_award_budgets": "80775",
+        "total_awarded": "80550",
+        "total_impact_points": "1369",
+        "total_initial_points": "79181",
+        "total_note_points": "12000",
+        "total_reserved_points": "225",
+        "total_returned_points": "14151",
+        "transferable": false
+      },
       "awardBudget": "2275",
       "initialPaid": "1550",
       "impactReserve": "725",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-356-f918eb0e9a45-229397589ba7.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975678450",
-      "updatedAt": "2026-12-08T05:31:09.469Z",
+      "updatedAt": "2026-12-08T05:31:16.167Z",
       "commentId": 7506586970,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-355-62f5da5893f7-921bd9938278",
