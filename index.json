@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EthLib#5566 (IV-G): from PQ the envelope of an external payload builder passes its checks",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-351-401f430a29fe-47078c6c5812.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48032708576",
-      "updatedAt": "2026-12-08T10:22:55.613Z",
+      "updatedAt": "2026-12-08T10:23:00.096Z",
       "commentId": 7513706955,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-379-9cc15c6edaca-26fdb87e11ea",
