@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS verifier runtime in EVM bytecode: entry prologue, wrong-length revert and both return phases on the credited executor (PRs 198/214)",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-381-4ce1e3a93b76-10776e5d029d",
+        "pr-367-cf09ebd86f06-e4fea6142a63"
+      ],
       "report": "reports/pr-388-c839b13a4f55-ddc9b274ff96.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48073270176",
-      "updatedAt": "2026-12-08T13:58:26.179Z",
+      "updatedAt": "2026-12-08T13:58:32.038Z",
       "commentId": 7518862455,
       "needsResume": true
     },
