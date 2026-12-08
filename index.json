@@ -15,6 +15,23 @@
       "title": "EthLib#2060: Post-PQ pending-deposit churn bound and delay-free epoch-boundary rise decomposition",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "800",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "160",
+        "total_award_budgets": "88150",
+        "total_awarded": "87970",
+        "total_impact_points": "2124",
+        "total_initial_points": "85846",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "15541",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-377-4c43be7e5da1-2e93646b145a.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48031131380",
-      "updatedAt": "2026-12-08T09:56:31.002Z",
+      "updatedAt": "2026-12-08T09:56:37.185Z",
       "commentId": 7512820354,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-316-c650f4b84d8f-8dafd249a467",
