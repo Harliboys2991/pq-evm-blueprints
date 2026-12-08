@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "M4 (IV-I): the EVM WOTS+C layer (68-byte encoding, 64 base-4 digits, sum 128, 64 chain steps, 1,072-byte leaf, 8/8/10-level fold) matches otsLeaf and treeFold",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-361-2d9bc13157d5-f67fa0a6bb70.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975912673",
-      "updatedAt": "2026-12-08T05:53:45.968Z",
+      "updatedAt": "2026-12-08T05:53:51.560Z",
       "commentId": 7507293668,
       "needsResume": true
     },
