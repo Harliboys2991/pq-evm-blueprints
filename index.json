@@ -15,6 +15,23 @@
       "title": "IV-H (EthLib#5604): EIP-8141 frameFees escrow, GASPRICE bounds, and frameDisbursement conservation & monotonicity",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2325",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "465",
+        "total_award_budgets": "85525",
+        "total_awarded": "85345",
+        "total_impact_points": "1995",
+        "total_initial_points": "83350",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "15145",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-363-04787dc7ba3a-31cdce36df11.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48015171796",
-      "updatedAt": "2026-12-08T08:00:39.071Z",
+      "updatedAt": "2026-12-08T08:00:45.052Z",
       "commentId": 7507706655,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-316-c650f4b84d8f-8dafd249a467",
