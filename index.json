@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-292-aad5d7cca365-696c3d4b68b5",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-14-249b515f6933-271367bb95c4",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse of the exact verified arithmetic artifact: bf_parts applies W.result.2.2.1 to establish all five output-limb bounds, and credited_butterfly applies W.result.2.2.2.1 to obtain the decoded butterfly identity. These feed butterfly_bridge and the four-stage cell_bridge induction, connecting the mutable packed-word computation to the field-valued fold reference. Replacing this dependency would require re-establishing the specialized butterfly bounds and algebraic bridge, not merely substituting a routine library lemma. This is formal infrastructure impact, not discovery credit for",
+            "reason_hash": "c90da8f17f3e6760d7750eed84eb09aff1553fe7070f52ce97054b75225e0ef0"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The downstream proof establishes a distinct in-place memory-schedule refinement, while the earlier artifact supplies substantive arithmetic correctness; the evidence does not indicate artificial splitting, circular attribution, or duplicate awards. The demonstrated reuse exceeds routine infrastructure, but does not justify unusually strong band3 impact. The remaining 15 reserve points return to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-14-249b515f6933-271367bb95c4"
       ],
       "report": "reports/pr-292-aad5d7cca365-696c3d4b68b5.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975678450",
-      "updatedAt": "2026-12-08T05:19:18.347Z",
+      "updatedAt": "2026-12-08T05:19:26.952Z",
       "commentId": 7506423812,
       "needsResume": true
     },
