@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-381-4ce1e3a93b76-10776e5d029d",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-214-20e57052bed2-8cef7b3043cb",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse of a specialized, sound symbolic executor, not merely an import or citation. In both downstream program demonstrations, Lead.seg converts checked srun segments into execution relations, Lead.trans composes them with the new any-length KECCAK256 step, and leadFrame yields the end-to-end EthLib runFrame conclusion and gas accounting. The eligible excerpt specifically supports leadFrame's execution-to-runFrame bridge. Replacing this machinery would require reconstructing substantial opcode execution and soundness arguments. This warrants band2, but the bounded demonstrations do ",
+            "reason_hash": "2ed416e0914a02ac107815384924e4251b749a800aa401eb76ee677b41941d43"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 30 points, from the existing 45-point reserve; return the remaining 15 points to the downstream contributor. The upfront payout remains unchanged. The award recognizes demonstrated mathematical reuse, not discovery credit for known execution principles. Related executor components and transitive memory infrastructure are not counted as separate awards, avoiding duplication or artificial splitting. The evidence establishes forward dependency use, not circular attribution, and does not justify spending the final band."
+      },
       "dependencies": [
         "pr-214-20e57052bed2-8cef7b3043cb"
       ],
       "report": "reports/pr-381-4ce1e3a93b76-10776e5d029d.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48042585121",
-      "updatedAt": "2026-12-08T11:25:25.812Z",
+      "updatedAt": "2026-12-08T11:25:33.024Z",
       "commentId": 7514532914,
       "needsResume": true
     },
