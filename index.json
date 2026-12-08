@@ -15,6 +15,23 @@
       "title": "IV-H (EthLib#5604): EIP-8141 APPROVE authorization, payer binding, irreversibility, and EIP-8250 state-gas/overflow guards",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2100",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "420",
+        "total_award_budgets": "81100",
+        "total_awarded": "80920",
+        "total_impact_points": "1399",
+        "total_initial_points": "79521",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "14231",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-357-c4d62d11f7c2-11a3abf5f658.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975678450",
-      "updatedAt": "2026-12-08T05:42:56.942Z",
+      "updatedAt": "2026-12-08T05:43:03.678Z",
       "commentId": 7506617153,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-292-aad5d7cca365-696c3d4b68b5",
