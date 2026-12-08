@@ -20,14 +20,38 @@
       "impactReserve": "760",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-355-62f5da5893f7-921bd9938278",
+        "status": "provisional",
+        "budget": 760,
+        "band_points": 253,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-344-28455192cd7d-2fabdae93795",
+            "points": "253",
+            "reason_excerpt": "M3 instantiates M1's first conjunct to obtain AdrsBytes, then applies it in w_leaf, w_node and w_roots to identify EVM-packed address bytes with the scheme's hash-domain addresses. These equalities feed the leaf, authentication-path and final root-hash proofs, so this is substantive use rather than an import or citation. The reused component is replaceable address-encoding infrastructure; M3 supplies its own FORS-specific rewrites and induction. This supports modest infrastructure impact, not discovery credit or credit for unused parts of M1.",
+            "reason_hash": "f4c68ed0bfb5835ee9e7c0c5128eb37c7f6e9332762a7700b0102fe3ad552bdc"
+          },
+          {
+            "band": 1,
+            "id": "pr-350-33ebb243f7e1-ecc43d5010fc",
+            "points": "253",
+            "reason_excerpt": "M3 instantiates M2's second conjunct as Bridge and applies it through hb to convert truncated EVM Keccak outputs into the scheme's addressed hashes. That conversion is used in the leaf case, each authentication-path induction step and the final hash of the roots buffer. It removes a genuine cross-representation proof obligation, but the reused portion is an implementation bridge for known Keccak mathematics, not M2's message-extraction result. The evidence supports useful, replaceable infrastructure impact rather than a higher-band mathematical advance.",
+            "reason_hash": "c843a76b3e6e6096f3e0fc2ec6e57d7584b6dd09b7523322210b9b999c2c3423"
+          }
+        ],
+        "reason": "Award two bands total: 506 points from the existing 760-point reserve, returning 254 points to the downstream contributor without changing the upfront payout or fixed result budget. The two awards concern distinct obligations—address serialization and hash-output correspondence—not separate awards for repeated applications. M3 adds its own slicing, path induction and root-concatenation reasoning, so the demonstrated reuse is not merely artificial splitting or duplication of the downstream result. The supplied proof shows no circular attribution. Neither identity arrangements nor claimed source"
+      },
       "dependencies": [
         "pr-344-28455192cd7d-2fabdae93795",
         "pr-350-33ebb243f7e1-ecc43d5010fc"
       ],
       "report": "reports/pr-355-62f5da5893f7-921bd9938278.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47972076002",
-      "updatedAt": "2026-12-08T04:56:48.155Z",
+      "updatedAt": "2026-12-08T04:56:57.133Z",
       "commentId": 7506082868,
       "needsResume": true
     },
