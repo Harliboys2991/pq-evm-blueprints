@@ -15,6 +15,23 @@
       "title": "CL-B1 (IV-G, EthLib#5566): a full parent payload with any requests keeps what honest attestations read (committee form; validity outside the checked statement)",
       "status": "credited",
       "points": "1200",
+      "walletTotalPoints": {
+        "impact_points": "1231",
+        "initial_points": "13269",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14500",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "3059",
+        "total_award_budgets": "89575",
+        "total_awarded": "89395",
+        "total_impact_points": "2124",
+        "total_initial_points": "87271",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "15826",
+        "transferable": false
+      },
       "awardBudget": "1200",
       "initialPaid": "960",
       "impactReserve": "240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-380-c88d3d0344c1-2203bd43021e.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48039147752",
-      "updatedAt": "2026-12-08T10:40:34.110Z",
+      "updatedAt": "2026-12-08T10:40:40.864Z",
       "commentId": 7513886675,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-353-3b69bc12b00f-88210989fe84",
