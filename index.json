@@ -15,6 +15,23 @@
       "title": "EL-B2: two Hegota EIP-8483 predeploys (types 0x05, 0x06) give EthLib's execution layer the request types its consensus layer lists, in ascending order",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "1231",
+        "initial_points": "11844",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13075",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "2774",
+        "total_award_budgets": "87675",
+        "total_awarded": "87495",
+        "total_impact_points": "2124",
+        "total_initial_points": "85371",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "15446",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-374-2f46e35829c8-1b6004397f6f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48019758639",
-      "updatedAt": "2026-12-08T09:04:52.251Z",
+      "updatedAt": "2026-12-08T09:04:58.392Z",
       "commentId": 7511288438,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-367-cf09ebd86f06-e4fea6142a63",
