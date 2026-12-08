@@ -504,15 +504,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EIP-7702 -> SETCODEFROM -> EIP-3607 Irreversible secp256k1 Retirement",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-316-c650f4b84d8f-8dafd249a467.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48002959770",
-      "updatedAt": "2026-12-08T07:36:15.916Z",
+      "updatedAt": "2026-12-08T09:34:47.344Z",
       "commentId": 7508862242,
-      "needsResume": false
+      "needsResume": true
     },
     {
       "id": "pr-315-8ebca86c29c1-54224d992dec",
@@ -527,15 +527,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "W3B.GasRecord_Sub20kAmortized: Bit-Exact Round-0 F_p Butterfly, Non-Overlapping SWAR pack5 Extraction, Montgomery BatchInv, and >=128-Bit k=3 WHIR Soundness",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-315-8ebca86c29c1-54224d992dec.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48001986408",
-      "updatedAt": "2026-12-08T07:31:25.274Z",
+      "updatedAt": "2026-12-08T09:36:17.910Z",
       "commentId": 7508171201,
-      "needsResume": false
+      "needsResume": true
     },
     {
       "id": "pr-361-2d9bc13157d5-f67fa0a6bb70",
