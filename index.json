@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-292-aad5d7cca365-696c3d4b68b5",
+      "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-evm-blueprints",
+      "pr": 292,
+      "head": "aad5d7cca3653233517a7945102867c7dbf9babb",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "970f40f4091ef05ec5a9584ed4e4afac82b33d3d0cbf599f80cc267425b6ea03",
+      "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "WHIR foldCoset4 in-place word-memory refinement",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "780",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "780",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "60",
+        "total_award_budgets": "78500",
+        "total_awarded": "77515",
+        "total_impact_points": "863",
+        "total_initial_points": "76652",
+        "total_note_points": "12000",
+        "total_reserved_points": "985",
+        "total_returned_points": "13172",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-292-aad5d7cca365-696c3d4b68b5",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-14-249b515f6933-271367bb95c4",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse of the exact verified arithmetic artifact: bf_parts applies W.result.2.2.1 to establish all five output-limb bounds, and credited_butterfly applies W.result.2.2.2.1 to obtain the decoded butterfly identity. These feed butterfly_bridge and the four-stage cell_bridge induction, connecting the mutable packed-word computation to the field-valued fold reference. Replacing this dependency would require re-establishing the specialized butterfly bounds and algebraic bridge, not merely substituting a routine library lemma. This is formal infrastructure impact, not discovery credit for",
+            "reason_hash": "c90da8f17f3e6760d7750eed84eb09aff1553fe7070f52ce97054b75225e0ef0"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The downstream proof establishes a distinct in-place memory-schedule refinement, while the earlier artifact supplies substantive arithmetic correctness; the evidence does not indicate artificial splitting, circular attribution, or duplicate awards. The demonstrated reuse exceeds routine infrastructure, but does not justify unusually strong band3 impact. The remaining 15 reserve points return to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
+      "dependencies": [
+        "pr-14-249b515f6933-271367bb95c4"
+      ],
+      "report": "reports/pr-292-aad5d7cca365-696c3d4b68b5.json",
+      "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975678450",
+      "updatedAt": "2026-12-08T05:31:33.173Z",
+      "commentId": 7506423812,
+      "needsResume": true
+    },
+    {
       "id": "pr-356-f918eb0e9a45-229397589ba7",
       "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
       "chainId": 61999,
@@ -125,70 +189,6 @@
       "updatedAt": "2026-12-08T05:21:48.655Z",
       "commentId": 7506082868,
       "needsResume": false
-    },
-    {
-      "id": "pr-292-aad5d7cca365-696c3d4b68b5",
-      "contract": "0xa066dD0c424FEc9dA22B9309dBabd57228d5114c",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-evm-blueprints",
-      "pr": 292,
-      "head": "aad5d7cca3653233517a7945102867c7dbf9babb",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "970f40f4091ef05ec5a9584ed4e4afac82b33d3d0cbf599f80cc267425b6ea03",
-      "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "WHIR foldCoset4 in-place word-memory refinement",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "780",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "780",
-        "problem": "pq-evm-blueprints",
-        "returned_points": "60",
-        "total_award_budgets": "78500",
-        "total_awarded": "77515",
-        "total_impact_points": "863",
-        "total_initial_points": "76652",
-        "total_note_points": "12000",
-        "total_reserved_points": "985",
-        "total_returned_points": "13172",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-292-aad5d7cca365-696c3d4b68b5",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-14-249b515f6933-271367bb95c4",
-            "points": "30",
-            "reason_excerpt": "Substantive reuse of the exact verified arithmetic artifact: bf_parts applies W.result.2.2.1 to establish all five output-limb bounds, and credited_butterfly applies W.result.2.2.2.1 to obtain the decoded butterfly identity. These feed butterfly_bridge and the four-stage cell_bridge induction, connecting the mutable packed-word computation to the field-valued fold reference. Replacing this dependency would require re-establishing the specialized butterfly bounds and algebraic bridge, not merely substituting a routine library lemma. This is formal infrastructure impact, not discovery credit for",
-            "reason_hash": "c90da8f17f3e6760d7750eed84eb09aff1553fe7070f52ce97054b75225e0ef0"
-          }
-        ],
-        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The downstream proof establishes a distinct in-place memory-schedule refinement, while the earlier artifact supplies substantive arithmetic correctness; the evidence does not indicate artificial splitting, circular attribution, or duplicate awards. The demonstrated reuse exceeds routine infrastructure, but does not justify unusually strong band3 impact. The remaining 15 reserve points return to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propagation."
-      },
-      "dependencies": [
-        "pr-14-249b515f6933-271367bb95c4"
-      ],
-      "report": "reports/pr-292-aad5d7cca365-696c3d4b68b5.json",
-      "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975678450",
-      "updatedAt": "2026-12-08T05:19:50.815Z",
-      "commentId": 7506423812,
-      "needsResume": true
     },
     {
       "id": "pr-354-3898d0784e34-f74f7e8de99c",
