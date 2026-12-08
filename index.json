@@ -15,6 +15,23 @@
       "title": "CL-A4 (EthLib#5566): from PQ the bid of an external builder passes and keeps attestation reads",
       "status": "credited",
       "points": "3700",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "9600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "9600",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "2860",
+        "total_award_budgets": "72825",
+        "total_awarded": "72645",
+        "total_impact_points": "863",
+        "total_initial_points": "71782",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "12347",
+        "transferable": false
+      },
       "awardBudget": "3700",
       "initialPaid": "2460",
       "impactReserve": "1240",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-340-267640542d58-671fba3768db.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47970969174",
-      "updatedAt": "2026-12-08T03:52:28.433Z",
+      "updatedAt": "2026-12-08T03:52:34.349Z",
       "commentId": 7504621287,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-313-56480f22a15f-ae34d5a419ec",
