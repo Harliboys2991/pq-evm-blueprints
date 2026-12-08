@@ -15,6 +15,23 @@
       "title": "IV-G (EthLib#5566): EIP-8205 PQ deposit preregistration anti-front-running, credential/VRF-root binding, and single-use consumption",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1475",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "295",
+        "total_award_budgets": "66675",
+        "total_awarded": "66495",
+        "total_impact_points": "863",
+        "total_initial_points": "65632",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "10392",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-343-fa9f1a8daa47-a9f8fae7fd5f.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47968409787",
-      "updatedAt": "2026-12-08T02:24:37.926Z",
+      "updatedAt": "2026-12-08T02:24:43.242Z",
       "commentId": 7502922814,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-344-28455192cd7d-2fabdae93795",
