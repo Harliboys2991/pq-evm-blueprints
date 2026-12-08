@@ -13,13 +13,17 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "IV-I step toward a bytecode refinement of Sphincs.verify: it equals a pure EVM-word model of the 7,804-byte calldata, composed from milestones M2, M3 and M4",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-350-33ebb243f7e1-ecc43d5010fc",
+        "pr-355-62f5da5893f7-921bd9938278",
+        "pr-361-2d9bc13157d5-f67fa0a6bb70"
+      ],
       "report": "reports/pr-367-cf09ebd86f06-e4fea6142a63.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48018143897",
-      "updatedAt": "2026-12-08T08:27:05.459Z",
+      "updatedAt": "2026-12-08T08:27:11.152Z",
       "commentId": 7510679996,
       "needsResume": true
     },
