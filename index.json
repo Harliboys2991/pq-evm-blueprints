@@ -15,13 +15,30 @@
       "title": "Formal: EthLib ADRS 32-byte packing and tweakable-hash domain separation injectivity (W3C.TweakableHashDomainSep)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "20",
+        "initial_points": "1400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1420",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "140",
+        "total_award_budgets": "68650",
+        "total_awarded": "68470",
+        "total_impact_points": "863",
+        "total_initial_points": "67607",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "11012",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-307-545611ab3b1b-72b9d706ca34.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47970486656",
-      "updatedAt": "2026-12-08T02:54:19.148Z",
+      "updatedAt": "2026-12-08T02:54:25.868Z",
       "commentId": 7503592760,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-298-ccd7fb7f92ce-6aeb99ce907b",
