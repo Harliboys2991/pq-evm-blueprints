@@ -59,15 +59,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact signature-node calldata partition for both LeanSphincsWallet modes",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-365-5e6689fc5ca4-232292bbad3d.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/48001431211",
-      "updatedAt": "2026-12-08T07:20:23.135Z",
+      "updatedAt": "2026-12-08T07:54:39.421Z",
       "commentId": 7508073618,
-      "needsResume": false
+      "needsResume": true
     },
     {
       "id": "pr-364-d7a42dca3eb5-58782aa9cbff",
@@ -82,15 +82,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "M5 (IV-I) is false as enrolled: LawfulGasMeter admits a meter that refuses every charge, so no EVM code can meet leanSphincs_evm_processMessage_iff_verify",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-364-d7a42dca3eb5-58782aa9cbff.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47978127877",
-      "updatedAt": "2026-12-08T06:41:41.652Z",
+      "updatedAt": "2026-12-08T07:53:19.154Z",
       "commentId": 7507974607,
-      "needsResume": false
+      "needsResume": true
     },
     {
       "id": "pr-360-5d1887e2d366-5a8cf8241bf6",
@@ -105,15 +105,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EIP-8141 frameTransactionHash binds the whole frame transaction, up to a Keccak-256 collision at one of its four named hash calls",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-360-5d1887e2d366-5a8cf8241bf6.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47977250384",
-      "updatedAt": "2026-12-08T06:21:50.337Z",
+      "updatedAt": "2026-12-08T07:51:53.047Z",
       "commentId": 7507904817,
-      "needsResume": false
+      "needsResume": true
     },
     {
       "id": "pr-363-04787dc7ba3a-31cdce36df11",
@@ -128,15 +128,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "IV-H (EthLib#5604): EIP-8141 frameFees escrow, GASPRICE bounds, and frameDisbursement conservation & monotonicity",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-363-04787dc7ba3a-31cdce36df11.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47975912673",
-      "updatedAt": "2026-12-08T06:13:13.397Z",
+      "updatedAt": "2026-12-08T07:46:42.942Z",
       "commentId": 7507706655,
-      "needsResume": false
+      "needsResume": true
     },
     {
       "id": "pr-361-2d9bc13157d5-f67fa0a6bb70",
