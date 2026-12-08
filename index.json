@@ -15,6 +15,23 @@
       "title": "IV-H (EthLib#5604): EIP-8141/7906/8250 ASSERT suffix, expiry-verifier, batch isolation, and nonce-key invariants over EthLib",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "525",
+        "problem": "pq-evm-blueprints",
+        "returned_points": "105",
+        "total_award_budgets": "65725",
+        "total_awarded": "65545",
+        "total_impact_points": "863",
+        "total_initial_points": "64682",
+        "total_note_points": "12000",
+        "total_reserved_points": "180",
+        "total_returned_points": "10202",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-334-35962761c69e-fa977355cfee.json",
       "run": "https://github.com/MuncleUscles/pq-evm-blueprints/actions/runs/47953945727",
-      "updatedAt": "2026-12-08T00:41:30.896Z",
+      "updatedAt": "2026-12-08T00:41:36.718Z",
       "commentId": 7500705518,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-335-91d3ef8d9f46-dd6885582433",
